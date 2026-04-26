@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="AutomationCI-Suite" parallel="none">
+    <test name="Security Tests">
+        <classes>
+            <class name="tests.SecurityTest"/>
+        </classes>
+    </test>
+    <test name="Migration Tests">
+        <classes>
+            <class name="tests.MigrationTest"/>
+        </classes>
+    </test>
+</suite>
